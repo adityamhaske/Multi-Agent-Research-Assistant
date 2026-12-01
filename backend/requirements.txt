@@ -54,7 +54,7 @@ lxml>=6.1.3
 # friendly — no GTK/native chain) and brute-force cosine over the SQLite vector store.
 # numpy was already present transitively; pinning it explicitly because corpus.py
 # imports it directly.
-pypdf>=6.16.2
+pypdf>=7.2.0
 # Corpus document parsers (RFC V3.1 §11.1). Pinned exactly, not floated: the extracted text
 # is what every citation is verified against, so both hosts must produce identical text
 # from the same file, which a minor-version drift in a parser can silently break.
