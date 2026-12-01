@@ -18,7 +18,7 @@
 # Provider SDKs
 openai==3.21.0
 anthropic==2.3.0
-google-genai==2.25.0
+google-genai==3.6.1
 
 # LangChain integrations over them
 langchain-core==1.6.12
